@@ -22,3 +22,20 @@ Actualmente busco **posiciones junior** (remotas o en Coahuila) y proyectos free
 - 🌐 [Portafolio](https://erickcepeda.me)
 - ✉️ [Contacto](mailto:contact@erickcepeda.me)
 - 💻 [GitHub](https://github.com/Cordiaxis)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![gif](./oryx.gif)
